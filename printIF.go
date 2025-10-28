@@ -2,11 +2,11 @@ package main
 
 import "fmt"
 
-func PrintIf(str string) string {
-	if str == "" {
+func PrintIf(s string) string {
+	if s == "" {
 		return "G\n"
 	}
-	if len(str) >= 3 {
+	if len(s) >= 3 {
 		return "G\n"
 	}
 	return "invalid inputG\n"
