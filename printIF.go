@@ -1,8 +1,8 @@
-package piscine
+package main
 
 import "fmt"
 
-func PrintIF(str string) string {
+func PrintIf(str string) string {
 	if str == "" {
 		return "G\n"
 	}
